@@ -33,7 +33,7 @@ miniTCG provides a model class to let you create your own lucky games easily.
    `}`  
 
    How use `$possible_results`?  
-   The possible values are: 'win-card:0', 'win-money:0', 'lost'  
+   The possible values are: `'win-card:0'`, `'win-money:0'`, `'lost'`  
    You can change the integer values of the first two result opitons to whatever you like, eg. 'win-money:250'.  
    The game model class will take care of the rest. :)
 
@@ -54,10 +54,10 @@ miniTCG provides a model class to let you create your own lucky games easily.
    `'trade_in' => array('name'=>'Tausch Mich', 'routing'=>'game_trade_in', 'wait_minutes'=>0),`  
    `'YOUR_GAME_KEY' => array('name'=>'GAME NAME', 'routing'=>'GAME_ROUTING_IDENTIFIER', 'wait_minutes'=>WAIT_TIME)`  
    
-   * YOUR_GAME_KEY: as you set it in step 1 when creating the method  
-   * GAME_NAME: How it will be displayed on the Website
-   * GAME_ROUTING_IDENTIFIER: as you set it in step 2 when adding the route
-   * WAIT_TIME: see [Change waiting times](#change-waiting-times) above, for what the possible values are.
+   * `YOUR_GAME_KEY`: as you set it in step 1 when creating the method  
+   * `GAME_NAME`: How it will be displayed on the Website
+   * `GAME_ROUTING_IDENTIFIER`: as you set it in step 2 when adding the route
+   * `WAIT_TIME`: see [Change waiting times](#change-waiting-times) above, for what the possible values are.
  
 ## Other Games (e.g. Javascript)
 TBA
