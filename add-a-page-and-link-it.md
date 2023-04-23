@@ -14,22 +14,22 @@ In this file you'll find a template method at the bottom for you to copy, paste 
 
 3. Add a new route 
 
-   * v0.1 
+   * __v0.1__  
 Open `/routing.php`. Within the file you'll also find this example code, with explanation.  
 `Routes::addRoute('IDENTIFIER','URL','controller','action');`
-    - `IDENTIFIER` is the key which is used for links and has to be unique
-    - `URL` is the address you enter in your browser, to view the page
-    - `controller` is the name of the class in lowercase, you added your action to, in step 2.
-    - `action` is the method name you chose in step 2.
+      - `IDENTIFIER` is the key which is used for links and has to be unique
+      - `URL` is the address you enter in your browser, to view the page
+      - `controller` is the name of the class in lowercase, you added your action to, in step 2.
+      - `action` is the method name you chose in step 2.
 
-    * v1.0 and higher
+    * __v1.0 and higher__  
 Login to the app as an admin and go to administration > application > routing. 
 Add a new route and set the following values:
-    - `Identifier` is the key which is used for links and has to be unique
-    - `URL in browser` is the address you enter in your browser, to view the page
-    - `Controller Class Name` is the name of the class, you added your method to, in step 2. _This field is case-sensitive!_
-    - `Method within Controller` is the method name you chose in step 2. 
-    - `Request Method` choose between get, post or get|post. Get enables the page to be accessed directly by entering the URL in the browser address field. Post enables it, so you can send form data to it. By choosing get|post it enables both.
+      - `Identifier` is the key which is used for links and has to be unique
+      - `URL in browser` is the address you enter in your browser, to view the page
+      - `Controller Class Name` is the name of the class, you added your method to, in step 2. _This field is case-sensitive!_
+      - `Method within Controller` is the method name you chose in step 2. 
+      - `Request Method` choose between get, post or get|post. Get enables the page to be accessed directly by entering the URL in the browser address field. Post enables it, so you can send form data to it. By choosing get|post it enables both.
 
 If everything is set up correctly, you should be able to access your new page using set URL.
 
