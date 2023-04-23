@@ -14,7 +14,7 @@ In this file you'll find a template method at the bottom for you to copy, paste 
 
 3. Add a new route 
 
-3.1 v0.1 
+   * v0.1 
 Open `/routing.php`. Within the file you'll also find this example code, with explanation.  
 `Routes::addRoute('IDENTIFIER','URL','controller','action');`
     - `IDENTIFIER` is the key which is used for links and has to be unique
@@ -22,7 +22,7 @@ Open `/routing.php`. Within the file you'll also find this example code, with ex
     - `controller` is the name of the class in lowercase, you added your action to, in step 2.
     - `action` is the method name you chose in step 2.
 
-3.2 v1.0 and higher
+    * v1.0 and higher
 Login to the app as an admin and go to administration > application > routing. 
 Add a new route and set the following values:
     - `Identifier` is the key which is used for links and has to be unique
