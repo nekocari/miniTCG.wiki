@@ -2,15 +2,15 @@
 
 ## Follow these steps to add a new page
 
-1. Put your **new file** somewhere in the `/views` folder.  
-Just the Content. The application will add the header and footer template.
+1. Put your **new file** somewhere in the `/app/views` folder. Note, that each language has it's own sub folder!  
+Include just the content of your page. The application will add the header and footer template.
 
-2. Add a **new method in a controller** class file, e.g. `controllers/pages.php`, which is mostly intended for static pages.
+2. Add a **new method in a controller** class file, e.g. `/app/controllers/pages.php`, which is mostly intended for static pages.
 In this file you'll find a template method at the bottom for you to copy, paste and edit, or you can copy it from here:  
 `public function action() { Layout::render('folder_within_views/your_page.php'); }`  
     - change `action` to be a unique method name within the class file
     - change the path `folder_within_views/your_page.php` so it points to your file **within** the views folder.  
-      Instead of `views/folder/page.php` simply write `folder/page.php`.
+      Instead of `app/views/en/folder/page.php` simply write `folder/page.php`.
 
 3. Add a new route 
 
