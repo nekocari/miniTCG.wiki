@@ -1,5 +1,26 @@
-# Game Basics
+# Version 1.0. and up
+## Change waiting times 
+* Login with your admin account
+* Go to `administration > games > view list`
+* Choose the game you want to edit
+* Set the waiting time in minutes, or make it a daily game.
 
+## How to add my own Game?
+
+### Lucky Games
+* Login with your admin account
+* Go to `administration > games > add`
+* Fill out the form
+  * For `Type` choose 'lucky'
+  * Define choices, either as texts, or by providing image paths
+  * Define possible results
+    * There has to be at least the same number of results as there are choices
+    * But it is possible to have more results than choices
+    * Result options are: `win-card:[NUMBER]` `win-money:[NUMBER]` `lost` (replace [NUMBER] with any positive integer)
+  * Insert 'game_default_lucky' as `Routing Identifier`
+
+
+# Version 0.1.
 
 ## Change waiting times
 Open the game_settings.php in the app root folder.
@@ -13,9 +34,9 @@ Possible values are:
 
 
 
-# How to add my own Game?
+## How to add my own Game?
 
-## Lucky Games
+### Lucky Games
 
 miniTCG provides a model class to let you create your own lucky games easily.
 
@@ -34,7 +55,7 @@ miniTCG provides a model class to let you create your own lucky games easily.
 
    How use `$possible_results`?  
    The possible values are: `'win-card:0'`, `'win-money:0'`, `'lost'`  
-   You can change the integer values of the first two result opitons to whatever you like, eg. 'win-money:250'.  
+   You can change the integer values of the first two result options to whatever you like, eg. 'win-money:250'.  
    The game model class will take care of the rest. :)
 
 2. Add a route to `/routing.php`  
@@ -59,5 +80,3 @@ miniTCG provides a model class to let you create your own lucky games easily.
    * `GAME_ROUTING_IDENTIFIER`: as you set it in step 2 when adding the route
    * `WAIT_TIME`: see [Change waiting times](#change-waiting-times) above, for what the possible values are.
  
-## Other Games (e.g. Javascript)
-TBA
