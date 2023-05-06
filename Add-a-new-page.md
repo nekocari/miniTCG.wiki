@@ -1,8 +1,41 @@
-# How to add a new page
+# Add a new Page
 
-## Follow these steps to add a new page
+Depending on your needs, there are 2 possibilities to add your custom page, since version 1.2.
 
-1. Put your **new file** somewhere in the `/app/views` folder. Note, that each language has it's own sub folder!  
+
+
+__[Variant A](#variant-a)__ *(only version 1.2. or higher)*
+  * for simple rendering of a view
+  * no unique routing identifier will be available
+
+
+__[Variant B](#variant-b)__
+  * more complex pages, where you would want to use a controller for programming logic
+  * create a unique routing identifier to use for linking
+
+
+## Variant A
+
+Follow these steps to add a new page  
+
+1. Put your **new file** somewhere in the `/app/views/(lang)/pages` folder.    
+Note, that each language has it's own sub folder! So most importantly add it in your main language, since it is used as a fallback.  
+Include just the content of your page. The application will add the header and footer template.
+
+2. Link to your new Page
+Your page can be accessed when entering `(yoururl.com)/pages/(yourfilename).php` in your browser. And that's the URL you can link to.
+
+__IMPORTANT__
+This only works for files you put in the `pages` subfolder!
+
+
+
+## Variant B
+
+Follow these steps to add a new page
+
+1. Put your **new file** somewhere in the `/app/views` folder.   
+Note, that each language has it's own sub folder! So most importantly add it in your main language, since it is used as a fallback.  
 Include just the content of your page. The application will add the header and footer template.
 
 2. Add a **new method in a controller** class file, e.g. `/app/controllers/pages.php`, which is mostly intended for static pages.
@@ -33,6 +66,6 @@ Add a new route and set the following values:
 
 If everything is set up correctly, you should be able to access your new page using set URL.
 
-## Link to your new page
+4. Link to your new page
 
 To link to your page you can use `ROUTES::getUri('IDENTIFIER');` which returns the URL, so you can change it in the routing settings later on, without having to update your links manually.
