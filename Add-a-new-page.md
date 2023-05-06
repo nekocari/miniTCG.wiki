@@ -22,7 +22,7 @@ Follow these steps to add a new page
 Note, that each language has it's own sub folder! So most importantly add it in your main language, since it is used as a fallback.  
 Include just the content of your page. The application will add the header and footer template.
 
-2. Link to your new Page
+2. Link to your new Page  
 Your page can be accessed when entering `(yoururl.com)/pages/(yourfilename).php` in your browser. And that's the URL you can link to.
 
 __IMPORTANT__
