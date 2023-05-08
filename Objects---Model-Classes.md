@@ -24,4 +24,23 @@ Every model that is a child class of `DbRecordModel` will inherit the following 
 
 For more details as to how they all work, have a look at the annotations in the `app/models/db_record_model.php` file.
 
+## Usage Examples
+
+**Case 1:**  
+Get the number of members that have signed up  
+`$member_count = Member::getCount();`
+
+**Case 2:**  
+Get the number of members that have activated their accounts (value of status field in database = 'default')  
+`$member_count = Member::getCount(['status'=>'default']);`
+
+**Case 3:**  
+Get the name of a specific member using their id  
+`$member123 = Member::getById(123);`  
+`$member_name = $member123->getName();`
+
+**Case 4:**  
+Get all levels ordered by their id and echo the name of each  
+`$level_array = Level::getAll(['id'=>'DESC']);`  
+`foreach($level_array as $level){ echo $level->getName(); }`    
 
