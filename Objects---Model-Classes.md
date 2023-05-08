@@ -24,7 +24,7 @@ Every model that is a child class of `DbRecordModel` will inherit the following 
 
 For more details as to how they all work, have a look at the annotations in the `app/models/db_record_model.php` file.
 
-## Usage Examples
+# Usage Examples
 
 **Case 1:**  
 Get the number of members that have signed up  
