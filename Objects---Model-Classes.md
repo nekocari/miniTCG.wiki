@@ -2,7 +2,7 @@
 
 ## What is a Model?
 
-Every model class represents an object, like a member, a card or an update. Models, most of them represent to an entry in the database (active record). Those classes come with some useful static methods you can use. These are basically functions you can use everywhere you like, e.g. `$member = Member::getById(1)`, which gives you an object with the data of the member with the id 1.
+Every model class represents an object, like a member, a card or an update. Most of them represent to an entry in the database (active record). Those classes come with some useful static methods you can use. These are basically functions you can use everywhere you like, e.g. `$member = Member::getById(1)`, which gives you an object with the data of the member with the id 1.
 
 ## Database Records
 
