@@ -77,7 +77,7 @@ Decks can be added by uploading the cards via the provided form. The app takes c
 The "Info text" accepts HTML, so you can use it however needed.  
 
 ### Updates  
-`Administration > Cards > upload`  
+`Administration > Cards > Update`  
 After some decks were added, they can't be collected right away, they have to be published in an Update.  
 When creating an Update, you get to choose which decks you want to publish.  
 
