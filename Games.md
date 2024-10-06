@@ -16,8 +16,46 @@
   * Define possible results
     * There has to be at least the same number of results as there are choices
     * But it is possible to have more results than choices
-    * Result options are: `win-card:[NUMBER]` `win-money:[NUMBER]` `lost` (replace [NUMBER] with any positive integer)
-  * Insert 'game_default_lucky' as `Routing Identifier`
+    * Prize result options are: `win-card:[NUMBER]` `win-money:[NUMBER]` `lost` (replace [NUMBER] with any positive integer)
+  * Insert 'game_default_lucky' as `Routing Identifier`, if you don't want/need a custom URL for your Game.
+  
+### Custom Games (Version 1.3.1)  
+You can add your own games and use the existing framework to hand out the prizes.  
+But you'll need to have at elast some coding expericen to alter any prexisting game code you have, to send a post request with the game result.  
+(Basically sending some sort of form data.)  
+
+This is how to add a javascript game:  
+
+1. Create a view for your game.  
+  Best put it in the `app/views/(lang)/games` folder with the other games.  
+  *(Most importantly add it in your main language!)*  
+  There you'll also find a simple template file for you to copy and edit.  
+  If your game requires you to add some html also put it in the view file.  
+2. Update your javascirpt game  
+  This is the part, where you have to finde the part in your games javascript code to find where the game ends.  
+  If you use the template view file you can use the following snipped at the point the player wins:  
+    `document.getElementById('result-input').value = 'won';`  
+    `document.getElementById('my-custom-game').submit();`  
+  And where the player looses add:  
+    `document.getElementById('result-input').value = 'lost';`  
+    `document.getElementById('my-custom-game').submit();`  
+  The first line updates the value of the hidden input in the html and the secound submits the form.  
+3. Does the javascript code come as a separate file?  
+  Put it in the `public/js` folder.  
+4. Login with your admin accont
+5. Navigate to `administration > games > add`
+6. Fill out the form
+   * For `Type` choose 'custom'
+   * define possible results and corresponding prizes
+  	 * Format is [RESULT]=>[PRIZE]
+  	 * separated by ','
+  	 * Prize result options are: `win-card:[NUMBER]` `win-money:[NUMBER]` `lost` (replace [NUMBER] with any positive integer)
+  	 * example for the two javascript results form step 2:
+  	  `won=>win-money:100, lost=>lost`
+   * View File is the one from step 1
+   * Javascript File is optional (see step 3)
+   * Insert 'game_custom' as `Routing Identifier`, if you don't want/need a custom URL for your Game.
+  
 
 
 # Version 0.1.
