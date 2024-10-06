@@ -21,28 +21,28 @@
   
 ### Custom Games (Version 1.3.1)  
 You can add your own games and use the existing framework to hand out the prizes.  
-But you'll need to have at elast some coding expericen to alter any prexisting game code you have, to send a post request with the game result.  
+But you'll need to have at least some coding experience to alter any preexisting game code you have, to send a post request containing the game result.  
 (Basically sending some sort of form data.)  
 
-This is how to add a javascript game:  
+Follow these steps to add a JavaScript game:  
 
 1. Create a view for your game.  
   Best put it in the `app/views/(lang)/games` folder with the other games.  
-  *(Most importantly add it in your main language!)*  
+  *(Most importantly, add it in your main language!)*  
   There you'll also find a simple template file for you to copy and edit.  
-  If your game requires you to add some html also put it in the view file.  
-2. Update your javascirpt game  
-  This is the part, where you have to finde the part in your games javascript code to find where the game ends.  
-  If you use the template view file you can use the following snipped at the point the player wins:  
+  If your game requires you to add some HTML also put it in the view file.  
+2. Update your JavaScript game  
+  This is the part, where you have to find the part in your game's JavaScript code where the game ends at.  
+  If you use the template view file, you can use the following snipped at the point the player wins:  
     `document.getElementById('result-input').value = 'won';`  
     `document.getElementById('my-custom-game').submit();`  
-  And where the player looses add:  
+  And where the player looses, add:  
     `document.getElementById('result-input').value = 'lost';`  
     `document.getElementById('my-custom-game').submit();`  
-  The first line updates the value of the hidden input in the html and the secound submits the form.  
-3. Does the javascript code come as a separate file?  
+  The first line updates the value of the hidden input in the HTML, and the second submits the form.  
+3. Does the JavaScript code come as a separate file?  
   Put it in the `public/js` folder.  
-4. Login with your admin accont
+4. Login with your admin account
 5. Navigate to `administration > games > add`
 6. Fill out the form
    * For `Type` choose 'custom'
@@ -50,10 +50,10 @@ This is how to add a javascript game:
   	 * Format is [RESULT]=>[PRIZE]
   	 * separated by ','
   	 * Prize result options are: `win-card:[NUMBER]` `win-money:[NUMBER]` `lost` (replace [NUMBER] with any positive integer)
-  	 * example for the two javascript results form step 2:
+  	 * example for the two JavaScript results form step 2:
   	  `won=>win-money:100, lost=>lost`
    * View File is the one from step 1
-   * Javascript File is optional (see step 3)
+   * JavaScript File is optional (see step 3)
    * Insert 'game_custom' as `Routing Identifier`, if you don't want/need a custom URL for your Game.
   
 
@@ -62,11 +62,11 @@ This is how to add a javascript game:
 
 ## Change waiting times
 Open the game_settings.php in the app root folder.
-What you need to change is the last value in the line, refering to the game you want to change: 
+What you need to change is the last value in the line, referring to the game you want to change: 
 `'wait_minutes'=>30`  
 The value in this example is 30, which means **30 minutes**.
 Possible values are:
-* positiv Integers - refering to minutes
+* Positive Integers - referring to minutes
 * 0 - for no waiting time at all 
 * false - game is playable only once per day (Note, that you do not have to put this in quotes, as it is a binary value.)
 
@@ -93,7 +93,7 @@ miniTCG provides a model class to let you create your own lucky games easily.
 
    How use `$possible_results`?  
    The possible values are: `'win-card:0'`, `'win-money:0'`, `'lost'`  
-   You can change the integer values of the first two result options to whatever you like, eg. 'win-money:250'.  
+   You can change the integer values of the first two result options to whatever you like, e.g. 'win-money:250'.  
    The game model class will take care of the rest. :)
 
 2. Add a route to `/routing.php`  
